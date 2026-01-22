@@ -4,6 +4,13 @@
 
 Creates a version in a manner similar to `lein-voom`.
 
+```
+20120219_223112-g123abcf
+^------+------^  ^--+--^
+       |            \----- git sha
+       \------------------ year/month/day/hour/minute/second of commit
+```
+
 There are two versions:
  - `voom-like-version.sh` - written in `bash`
  - `voom-like-version` - written in [`babashka`](https://github.com/borkdude/babashka)
